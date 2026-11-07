@@ -42,3 +42,11 @@ copy the database file wherever it is needed.
 `EMBED_DOC_PREFIX` defaults to `passage:` for embedding models that expect a
 document prefix. Set it empty for models that do not. `EMBED_DIM=0` keeps the
 full vector; set a positive value to truncate it.
+
+## LLM
+
+I run the following:  
+
+```bash
+./llama-server -ngl 99 --port 8080 --no-webui -c 2048 --log-disable --slots --parallel 1 -m ../../../models/Qwen3-4B-Q4_K_M.gguf
+```
